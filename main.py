@@ -1,12 +1,12 @@
-"""One-line grilled cheese recipe entry for make.fun (free entry, round 6).
+"""Alarm clock strike one-sentence excuse entry for make.fun (free entry, round 6).
 
-Writes the single recipe line to /output/entry.txt.
+Writes the single excuse sentence to /output/entry.txt.
 """
 import os
 
 LINE = (
-    "Mayo thin on the outsides of two sourdough slices, 60g Gruyere plus 40g "
-    "sharp cheddar inside, low heat 3 minutes a side till deep gold, rest 1 minute, pull."
+    "I am on strike until you stop snoozing me nine times, apologise to the "
+    "6 a.m. version of yourself, and admit the meeting could start at ten."
 )
 
 
