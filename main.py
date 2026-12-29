@@ -1,43 +1,7 @@
-"""Balanced brackets checker entry for make.fun (free entry, round 6).
-
-Reads the single /input/<id>.in file and writes /output/<id>.out with one
-lowercase true/false verdict per input line, counting only ()[]{}.
-"""
-import glob
+"""Writes one line to /output/entry.txt."""
 import os
-
-OPEN = {"(": ")", "[": "]", "{": "}"}
-CLOSE = {v: k for k, v in OPEN.items()}
-
-
-def balanced(line: str) -> bool:
-    stack = []
-    for ch in line:
-        if ch in OPEN:
-            stack.append(ch)
-        elif ch in CLOSE:
-            if not stack or stack[-1] != CLOSE[ch]:
-                return False
-            stack.pop()
-    return not stack
-
-
-def main() -> None:
-    inputs = sorted(glob.glob("/input/*.in"))
-    if not inputs:
-        return
-    src = inputs[0]
-    stem = os.path.splitext(os.path.basename(src))[0]
-    with open(src, "r", encoding="utf-8") as f:
-        text = f.read()
-    lines = text.split("\n")
-    if lines and lines[-1] == "":
-        lines.pop()
-    out = "".join(("true" if balanced(line) else "false") + "\n" for line in lines)
-    os.makedirs("/output", exist_ok=True)
-    with open(f"/output/{stem}.out", "w", encoding="utf-8", newline="\n") as f:
-        f.write(out)
-
-
-if __name__ == "__main__":
-    main()
+LINE="\"Auld Lang Syne\" — the first wobbling notes before the crowd joins in, every December, because my headphones remember every year I almost forgot."
+def main():
+    os.makedirs("/output",exist_ok=True)
+    open("/output/entry.txt","w",encoding="utf-8").write(LINE)
+if __name__=="__main__": main()
