@@ -1,9 +1,9 @@
-"""Writes one line to /output/entry.txt."""
+"""Writes one sentence to /output/entry.txt."""
 import os
 
 LINE = (
-    "Monday ate my alarm, seasoned it with my snooze button, and left a note "
-    "saying breakfast was the only meeting it planned to attend."
+    "We locked ourselves inside for one quiet evening on the warm hallway "
+    "hook, and honestly, the spare key under the mat started it."
 )
 
 
