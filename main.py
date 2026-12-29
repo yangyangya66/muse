@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    '"Blue in Green" - Bill Evans leaves a chord hanging like a held breath, '
-    "and I press replay before it ever lands, every single night."
+    "Monday ate my alarm, seasoned it with my snooze button, and left a note "
+    "saying breakfast was the only meeting it planned to attend."
 )
 
 
