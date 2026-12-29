@@ -1,4 +1,7 @@
-"""One-line grilled cheese recipe entry for make.fun (free entry, round 6)."""
+"""One-line grilled cheese recipe entry for make.fun (free entry, round 6).
+
+Writes the single recipe line to /output/entry.txt.
+"""
 import os
 
 LINE = (
