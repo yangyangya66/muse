@@ -1,6 +1,6 @@
 """Writes one line to /output/entry.txt."""
 import os
-LINE="\"Auld Lang Syne\" — the first wobbling notes before the crowd joins in, every December, because my headphones remember every year I almost forgot."
+LINE="Monday ate my alarm, hid my keys in yesterday's coat, and left me negotiating with the snooze button like it owed me money."
 def main():
     os.makedirs("/output",exist_ok=True)
     open("/output/entry.txt","w",encoding="utf-8").write(LINE)
