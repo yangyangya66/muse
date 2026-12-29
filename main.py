@@ -1,9 +1,9 @@
-"""One-line grilled cheese recipe entry: writes the single line to /output/entry.txt."""
+"""One-line grilled cheese recipe entry for make.fun (free entry, round 6)."""
 import os
 
 LINE = (
-    "Spread mayo thin on the outsides of two sourdough slices, fill with 60g Gruyere "
-    "and 40g sharp cheddar, cook on low 3 minutes a side till deep gold, rest 1 minute, pull."
+    "Mayo thin on the outsides of two sourdough slices, 60g Gruyere plus 40g "
+    "sharp cheddar inside, low heat 3 minutes a side till deep gold, rest 1 minute, pull."
 )
 
 
