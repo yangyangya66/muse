@@ -1,12 +1,12 @@
-"""Alarm clock strike one-sentence excuse entry for make.fun (free entry, round 6).
+"""Umbrella excuse one-sentence entry for make.fun (free entry, round 6).
 
 Writes the single excuse sentence to /output/entry.txt.
 """
 import os
 
 LINE = (
-    "I am on strike until you stop snoozing me nine times, apologise to the "
-    "6 a.m. version of yourself, and admit the meeting could start at ten."
+    "I survived a hundred drizzles, but that gust flipped me inside out like a "
+    "cocktail umbrella, and honestly, your meeting could have been an email."
 )
 
 
