@@ -19,7 +19,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/yangyangya66/muse/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/leaderboard)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/yangyangya66/muse/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
 
-Entry for the make.fun bounty "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse" (https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1).
+Entry for the make.fun bounty "First to pass: balanced brackets checker" (https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc).
 
 ## Run it
 
