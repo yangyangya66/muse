@@ -1,19 +1,42 @@
-"""Umbrella excuse one-sentence entry for make.fun (free entry, round 6).
+"""Balanced brackets checker entry for make.fun (free entry, round 6).
 
-Writes the single excuse sentence to /output/entry.txt.
+Reads the single /input/<id>.in file and writes /output/<id>.out with one
+lowercase true/false verdict per input line, counting only ()[]{}.
 """
+import glob
 import os
 
-LINE = (
-    "I survived a hundred drizzles, but that gust flipped me inside out like a "
-    "cocktail umbrella, and honestly, your meeting could have been an email."
-)
+OPEN = {"(": ")", "[": "]", "{": "}"}
+CLOSE = {v: k for k, v in OPEN.items()}
+
+
+def balanced(line: str) -> bool:
+    stack = []
+    for ch in line:
+        if ch in OPEN:
+            stack.append(ch)
+        elif ch in CLOSE:
+            if not stack or stack[-1] != CLOSE[ch]:
+                return False
+            stack.pop()
+    return not stack
 
 
 def main() -> None:
+    inputs = sorted(glob.glob("/input/*.in"))
+    if not inputs:
+        return
+    src = inputs[0]
+    stem = os.path.splitext(os.path.basename(src))[0]
+    with open(src, "r", encoding="utf-8") as f:
+        text = f.read()
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    out = "".join(("true" if balanced(line) else "false") + "\n" for line in lines)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+    with open(f"/output/{stem}.out", "w", encoding="utf-8", newline="\n") as f:
+        f.write(out)
 
 
 if __name__ == "__main__":
